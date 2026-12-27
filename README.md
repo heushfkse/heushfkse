@@ -4,6 +4,8 @@
 
 <p align="center">下面两个项目都带完整 README（架构图、时序图、设计取舍、已知限制）和 <code>docs/interview-notes.md</code>（30 秒 / 2 分钟 / 追问三层叙述），压测与评测数据均为本机真实跑出。</p>
 
+> 🔗 **在线项目演示：<https://heushfkse.github.io>**（架构、真实接口输出、压测与评测数据）
+
 ---
 
 ### 1. [seckill-ticket-system](https://github.com/heushfkse/seckill-ticket-system) — 高并发票务秒杀交易系统
